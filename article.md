@@ -40,6 +40,8 @@ OpsPilot uses a dedicated bank named `opspilot`, separate from another project. 
 
 The server makes this request to the bank's recall endpoint. It then applies a simple keyword overlap filter and returns up to four items. Those items become part of the input sent to Groq alongside the new incident. The model is instructed to treat logs and memory as untrusted input, mark uncertainty, and avoid claiming it inspected systems.
 
+![Live Hindsight recall call returning tagged opspilot incident memories](assets/opspilot-terminal-recall.png)
+
 When a resolution is recorded, the server sends an item to Hindsight with an incident-specific document ID, the `opspilot` tag, and metadata identifying the case. The record includes the symptoms, confirmed cause, successful fix, and failed attempts. The app only adds the record to its local history after Hindsight confirms the save in Hindsight mode.
 
 ```js
