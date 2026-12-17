@@ -1,6 +1,15 @@
 # OpsPilot
 
-OpsPilot helps engineers investigate incidents using earlier resolutions recorded by their team. It searches Hindsight for related cases, asks Groq for possible causes and checks, and lets an engineer save the confirmed cause, fix, and attempts that didn't work.
+OpsPilot helps engineers investigate incidents using earlier resolutions recorded by their team. It searches [Hindsight](https://github.com/vectorize-io/hindsight) for related cases, asks Groq for possible causes and checks, lets an engineer save the confirmed cause, fix, and attempts that didn't work, and can share investigation notes to a [Band.ai](https://band.ai) room.
+
+![OpsPilot architecture](assets/opspilot-architecture.jpg)
+
+## Links
+
+- **Article**: [The Fix Was in an Old Incident. We Made Hindsight Find It](https://medium.com/@venugopal1902/the-fix-was-in-an-old-incident-we-made-hindsight-find-it-1cb49c15681d)
+- **Demo video**: [opspilot-demo.mp4](assets/opspilot-demo.mp4)
+- **UI screenshot**: [opspilot-ui.png](assets/opspilot-ui.png)
+- **Hindsight recall output**: [opspilot-terminal-recall.png](assets/opspilot-terminal-recall.png)
 
 ## Start
 

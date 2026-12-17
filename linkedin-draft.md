@@ -13,7 +13,9 @@ Code: https://github.com/venugopal1902/opspilot
 
 #AIAgents #Hindsight #AgentMemory #BandAI #DevOps
 
+*(Attach `assets/opspilot-demo.mp4` and tag the Code.in account before publishing.)*
+
 ## Comments to add after publishing
 
-- Article: [PUBLIC ARTICLE URL]
+- Article: https://medium.com/@venugopal1902/the-fix-was-in-an-old-incident-we-made-hindsight-find-it-1cb49c15681d
 - Hindsight: https://github.com/vectorize-io/hindsight
